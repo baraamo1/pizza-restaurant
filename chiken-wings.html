@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chiken wings</title>
+    <link rel="stylesheet" href="info.css">
+    <link rel="icon" href="img/chiken-wings.png">
+</head>
+<body>
+     <a href="index.html" id="back">
+        <button id="backsy">Back</button>
+    </a>
+
+    <p id="name">Chiken wings:</p>
+<div>
+<img src="img/chiken-wings.png" id="img">
+
+<p id="description">
+   A tasty Chiken wings beside the main dish to make you have th full an greatest try in our restaurant .
+</p>
+</p>
+<div align="center">
+<button class="order">order now !</button>
+</div>
+</div>
+    <audio id="ordersound">
+<source src="audio/pay.mp3" type="audio/mp3">
+</audio>
+
+
+
+<script>
+
+let buttons = document.querySelectorAll(".order");
+
+let sound = document.getElementById("ordersound");
+
+buttons.forEach(button=>{ 
+  button.addEventListener("click",
+function(){
+   sound.currentTime=0; sound.play(); 
+  } ); 
+});
+
+</script>
+</body>
+</html>

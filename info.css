@@ -1,0 +1,75 @@
+body{
+    background-color: #f1e095;
+}
+#name{
+    font-size: 40px;
+      font-family: "Bad Script", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+#img{
+    width: 400px;
+    float: right;
+    border: 4px solid;
+    border-radius: 20px;
+    background-color: #b9ab6a;
+    box-shadow: #5b0e14 8px 8px;
+}
+#description{
+          font-family: "Permanent Marker", cursive;
+  font-weight: 400;
+  font-style: normal;
+
+}
+#dd{
+      display: flex;
+  align-items: center;
+}
+.order{
+        text-align: center;
+    border: #5b0e14 solid 4px;
+    border-radius: 9px;
+    
+    background-color: #f1e095;
+    font-family: "Permanent Marker", cursive;
+  font-weight: 400;
+  font-style: normal;
+  width: 150px;
+   transition: 0.2s;
+   box-shadow:#160305 4px 4px;
+   cursor: pointer;
+
+}
+.order:hover{
+    background-color:#a7964b ;
+    transform: scale(1.05);
+   
+}
+.order:active{
+    transform: translate(1px, 1px);
+    box-shadow: none;
+}
+#backsy{
+        text-align: center;
+    border: #5b0e14 solid 4px;
+    border-radius: 9px;
+    
+    background-color: #f1e095;
+    font-family: "Permanent Marker", cursive;
+  font-weight: 400;
+  font-style: normal;
+  width: fit-content;
+   transition: 0.2s;
+   box-shadow:#160305 4px 4px;
+   cursor: pointer;
+font-size: 20px;
+}
+#backsy:hover{
+        background-color:#a7964b ;
+    transform: scale(1.05);
+   
+}
+#backsy:active{
+     transform: translate(1px, 1px);
+    box-shadow: none;
+}
